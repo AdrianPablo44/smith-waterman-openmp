@@ -45,19 +45,3 @@ El programa imprime las secuencias, el puntaje máximo y el alineamiento reconst
 OMP_NUM_THREADS=4 ./smith-waterman AAACGT AAAGT
 ```
 
-## Compilar el artículo
-
-```sh
-cd formato
-latexmk -pdf -interaction=nonstopmode -halt-on-error articulo_smith_waterman_openmp.tex
-```
-
-El PDF se genera en `formato/articulo_smith_waterman_openmp.pdf`.
-
-## Estructura
-
-- `formato/articulo_smith_waterman_openmp.tex`: artículo sobre la implementación wavefront con OpenMP.
-- `formato/ieeeconf.cls` y archivos auxiliares de `formato/`: clase y recursos LaTeX.
-- `programas/smith-waterman.c`: implementación en C, con traceback secuencial.
-
-**Nota para publicar:** comprueba que `programas/smith-waterman.c` esté versionado en el repositorio; ese archivo es necesario para ejecutar el comando de compilación del programa.
